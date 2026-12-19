@@ -1,13 +1,13 @@
 {
-  "tokens": "30B",
-  "raw_total_tokens": 30042648143,
+  "tokens": "31B",
+  "raw_total_tokens": 31157633424,
   "max_concurrent_sessions": 7,
   "session_count": 2602,
-  "active_days": 233,
+  "active_days": 241,
   "active_hours": 193,
   "longest_streak_hours": 26,
-  "rank": 904,
+  "rank": 928,
   "warnings": "",
   "source": "platform API (tokens/sessions/activeDays/activeTime) + local time-metrics (peak concurrent/longest streak)",
-  "updated": "2026-12-11T02:00:19Z"
+  "updated": "2026-12-19T02:00:49Z"
 }
